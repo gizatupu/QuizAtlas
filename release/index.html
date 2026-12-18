@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>QuizAtlas — download</title>
+    <link rel="icon" href="icon-192.png" />
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        background: radial-gradient(900px 600px at 15% -10%, #241a4d 0%, transparent 60%),
+                    radial-gradient(700px 500px at 90% 0%, #0d3b45 0%, transparent 55%), #05070f;
+        color: #eef1f8;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 32px 20px;
+        line-height: 1.55;
+      }
+      .wrap { width: 100%; max-width: 520px; }
+      .logo { width: 96px; height: 96px; border-radius: 26px; box-shadow: 0 24px 60px rgba(124,58,237,.45); }
+      h1 { font-size: 34px; letter-spacing: -.03em; margin: 22px 0 8px; }
+      p.lead { color: #a9b0c6; font-size: 15px; max-width: 44ch; }
+      .btns { display: grid; gap: 12px; margin: 26px 0 8px; }
+      a.btn {
+        display: flex; align-items: center; justify-content: space-between; gap: 12px;
+        padding: 16px 20px; border-radius: 16px; text-decoration: none; font-weight: 650;
+        color: #08090f; background: linear-gradient(120deg, #8b5cf6, #22d3ee);
+        box-shadow: 0 16px 40px rgba(124,58,237,.32);
+        transition: transform .16s ease;
+      }
+      a.btn.ghost {
+        color: #eef1f8; background: rgba(255,255,255,.05);
+        border: 1px solid rgba(255,255,255,.12); box-shadow: none;
+      }
+      a.btn:hover { transform: translateY(-2px); }
+      a.btn small { display: block; font-weight: 500; font-size: 11.5px; opacity: .75; }
+      .card {
+        margin-top: 22px; padding: 20px; border-radius: 20px;
+        background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08);
+      }
+      h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .12em; color: #8f97ad; margin-bottom: 12px; }
+      ol { margin-left: 18px; color: #c3c9da; font-size: 13.5px; display: grid; gap: 8px; }
+      .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 22px; }
+      .stat { background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.07); border-radius: 14px; padding: 12px; text-align: center; }
+      .stat b { display: block; font-size: 18px; }
+      .stat span { font-size: 10.5px; text-transform: uppercase; letter-spacing: .1em; color: #8f97ad; }
+      footer { margin-top: 26px; font-size: 11.5px; color: #6f7791; }
+      code { background: rgba(255,255,255,.07); padding: 2px 6px; border-radius: 6px; font-size: 11px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <img class="logo" src="icon-192.png" alt="QuizAtlas icon" />
+      <h1>QuizAtlas</h1>
+      <p class="lead">8,648 trivia questions across science, film, history, geography, flags, landmarks and general knowledge. 100 levels, XP, coins, streaks and daily challenges.</p>
+
+      <div class="stats">
+        <div class="stat"><b>8,648</b><span>questions</span></div>
+        <div class="stat"><b>100</b><span>levels</span></div>
+        <div class="stat"><b>7</b><span>topics</span></div>
+      </div>
+
+      <div class="btns">
+        <a class="btn" href="QuizAtlas-1.0.apk" download>
+          <span>Download for Android<small>QuizAtlas-1.0.apk · 13 MB · Android 5.1+</small></span>
+          <span>⬇</span>
+        </a>
+        <a class="btn ghost" href="https://work-1-ankihwhegwxeanry.prod-runtime.all-hands.dev/" target="_blank" rel="noreferrer">
+          <span>Play in the browser<small>No install, works on any device</small></span>
+          <span>→</span>
+        </a>
+      </div>
+
+      <div class="card">
+        <h2>Install on Android</h2>
+        <ol>
+          <li>Download the APK on your phone.</li>
+          <li>Open it and allow installs from this source when prompted.</li>
+          <li>Launch QuizAtlas — everything works offline after the first run.</li>
+        </ol>
+      </div>
+
+      <footer>
+        Package <code>com.quizatlas.app</code> · version 1.0 · self-signed build for testing.
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,2342 @@
+[
+ {
+  "name": "Eiffel Tower",
+  "city": "Paris",
+  "country": "France",
+  "type": "Monument",
+  "famous": true,
+  "blurb": "The Eiffel Tower is a lattice tower on the Champ de Mars in Paris, France. It is named after the engineer Gustave Eiffel, whose company designed and built the tower from 1887 to 1889.",
+  "image": "poi/eiffel-tower.jpg",
+  "wiki": "Eiffel Tower"
+ },
+ {
+  "name": "Louvre Museum",
+  "city": "Paris",
+  "country": "France",
+  "type": "Museum",
+  "famous": true,
+  "blurb": "The Louvre is a national art museum in Paris, France. It is located on the Right Bank of the Seine in the city's 1st arrondissement and home to some of the most canonical works of Western art,...",
+  "image": "poi/louvre-museum.jpg",
+  "wiki": "Louvre"
+ },
+ {
+  "name": "Notre-Dame de Paris",
+  "city": "Paris",
+  "country": "France",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Notre-Dame de Paris dam də paʁi] : \"Cathedral of Our Lady of Paris\"), often referred to simply as Notre-Dame, is a medieval Catholic cathedral and basilica on the Île de la Cité, in the 4th...",
+  "image": "poi/notre-dame-de-paris.jpg",
+  "wiki": "Notre-Dame de Paris"
+ },
+ {
+  "name": "Arc de Triomphe",
+  "city": "Paris",
+  "country": "France",
+  "type": "Monument",
+  "famous": true,
+  "blurb": "The Arc de Triomphe de l'Étoile, often simply called the Arc de Triomphe, is one of the most famous monuments in Paris, France.",
+  "image": "poi/arc-de-triomphe.jpg",
+  "wiki": "Arc de Triomphe"
+ },
+ {
+  "name": "Palace of Versailles",
+  "city": "Versailles",
+  "country": "France",
+  "type": "Palace",
+  "famous": true,
+  "blurb": "The Palace of Versailles is a château and historic monument in Versailles in the Yvelines department of France, southwest of Paris.",
+  "image": "poi/palace-of-versailles.jpg",
+  "wiki": "Palace of Versailles"
+ },
+ {
+  "name": "Mont Saint-Michel",
+  "city": "Normandy",
+  "country": "France",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Mont-Saint-Michel is a tidal island and mainland commune in Normandy, France. The island lies approximately one kilometre off France's north-western coast, at the mouth of the Couesnon River near...",
+  "image": "poi/mont-saint-michel.jpg",
+  "wiki": "Mont Saint-Michel"
+ },
+ {
+  "name": "Colosseum",
+  "city": "Rome",
+  "country": "Italy",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "The Colosseum is an elliptical amphitheatre in the centre of the city of Rome, Italy, just east of the Roman Forum.",
+  "image": "poi/colosseum.jpg",
+  "wiki": "Colosseum"
+ },
+ {
+  "name": "St. Peter's Basilica",
+  "city": "Vatican City",
+  "country": "Vatican City",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "The Papal Basilica of Saint Peter in the Vatican, or simply St. Peter's Basilica, is a church of the Italian Renaissance located in Vatican City, an independent microstate enclaved within the city...",
+  "image": "poi/st-peter-s-basilica.jpg",
+  "wiki": "St. Peter's Basilica"
+ },
+ {
+  "name": "Trevi Fountain",
+  "city": "Rome",
+  "country": "Italy",
+  "type": "Monument",
+  "famous": true,
+  "blurb": "The Trevi Fountain is an 18th-century fountain in the Trevi district in Rome, Italy, designed by Italian architect Nicola Salvi and completed by Giuseppe Pannini in 1762.",
+  "image": "poi/trevi-fountain.jpg",
+  "wiki": "Trevi Fountain"
+ },
+ {
+  "name": "Leaning Tower of Pisa",
+  "city": "Pisa",
+  "country": "Italy",
+  "type": "Monument",
+  "famous": true,
+  "blurb": "The Leaning Tower of Pisa, or simply the Tower of Pisa, is the campanile, or freestanding bell tower, of Pisa Cathedral.",
+  "image": "poi/leaning-tower-of-pisa.jpg",
+  "wiki": "Leaning Tower of Pisa"
+ },
+ {
+  "name": "St Mark's Basilica",
+  "city": "Venice",
+  "country": "Italy",
+  "type": "Religious",
+  "famous": false,
+  "blurb": "The Patriarchal Cathedral Basilica of Saint Mark, commonly known as St Mark's Basilica, is the cathedral church of the Patriarchate of Venice; it became the episcopal seat of the Patriarch of...",
+  "image": "poi/st-mark-s-basilica.jpg",
+  "wiki": "St Mark's Basilica"
+ },
+ {
+  "name": "Pompeii",
+  "city": "Naples",
+  "country": "Italy",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "Pompeii was a city in what is now the municipality of Pompei, near Naples, in the Campania region of Italy.",
+  "image": "poi/pompeii.jpg",
+  "wiki": "Pompeii"
+ },
+ {
+  "name": "Milan Cathedral",
+  "city": "Milan",
+  "country": "Italy",
+  "type": "Religious",
+  "famous": false,
+  "blurb": "Milan Cathedral, or Metropolitan Cathedral-Basilica of the Nativity of Saint Mary, is the cathedral church of Milan, Lombardy, Italy.",
+  "image": "poi/milan-cathedral.jpg",
+  "wiki": "Milan Cathedral"
+ },
+ {
+  "name": "Sagrada Familia",
+  "city": "Barcelona",
+  "country": "Spain",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Basílica i Temple Expiatori de la Sagrada Família, or simply Sagrada Família, is a Catholic Basilica under construction in the Eixample district of Barcelona, Catalonia, Spain.",
+  "image": "poi/sagrada-familia.jpg",
+  "wiki": "Sagrada Família"
+ },
+ {
+  "name": "Alhambra",
+  "city": "Granada",
+  "country": "Spain",
+  "type": "Palace",
+  "famous": true,
+  "blurb": "The Alhambra is a palace and fortress complex located in Granada, Spain. It is one of the most famous monuments of Islamic architecture and the only well-preserved palace from the medieval Islamic...",
+  "image": "poi/alhambra.jpg",
+  "wiki": "Alhambra"
+ },
+ {
+  "name": "Park Guell",
+  "city": "Barcelona",
+  "country": "Spain",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "Park Güell is a complex of parks and gardens in Barcelona with architectural elements, located in the La Salut neighborhood of the Gràcia district in Barcelona, Catalonia, Spain.",
+  "image": "poi/park-guell.jpg",
+  "wiki": "Park Güell"
+ },
+ {
+  "name": "Prado Museum",
+  "city": "Madrid",
+  "country": "Spain",
+  "type": "Museum",
+  "famous": true,
+  "blurb": "The Museo del Prado, officially known as Museo Nacional del Prado, is the main Spanish national art museum, located in central Madrid.",
+  "image": "poi/prado-museum.jpg",
+  "wiki": "Museo del Prado"
+ },
+ {
+  "name": "Plaza Mayor",
+  "city": "Madrid",
+  "country": "Spain",
+  "type": "Landmark",
+  "famous": false,
+  "blurb": "The Plaza Mayor is the principal public square in the heart of Madrid, the capital of Spain. It was once the centre of Old Madrid.",
+  "image": "poi/plaza-mayor.jpg",
+  "wiki": "Plaza Mayor, Madrid"
+ },
+ {
+  "name": "Mosque-Cathedral of Cordoba",
+  "city": "Cordoba",
+  "country": "Spain",
+  "type": "Religious",
+  "famous": false,
+  "blurb": "The Mosque–Cathedral of Córdoba is the cathedral of the Roman Catholic Diocese of Córdoba in the Spanish region of Andalusia.",
+  "image": "poi/mosque-cathedral-of-cordoba.jpg",
+  "wiki": "Mosque–Cathedral of Córdoba"
+ },
+ {
+  "name": "Stonehenge",
+  "city": "Wiltshire",
+  "country": "United Kingdom",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "Stonehenge is a prehistoric megalithic structure on Salisbury Plain in Wiltshire, England, two miles west of Amesbury.",
+  "image": "poi/stonehenge.jpg",
+  "wiki": "Stonehenge"
+ },
+ {
+  "name": "Tower of London",
+  "city": "London",
+  "country": "United Kingdom",
+  "type": "Castle",
+  "famous": true,
+  "blurb": "The Tower of London, officially His Majesty's Royal Palace and Fortress of the Tower of London, is a historic citadel and castle on the north bank of the River Thames in London, England.",
+  "image": "poi/tower-of-london.jpg",
+  "wiki": "Tower of London"
+ },
+ {
+  "name": "Big Ben",
+  "city": "London",
+  "country": "United Kingdom",
+  "type": "Monument",
+  "famous": true,
+  "blurb": "Big Ben is the nickname for the Great Bell of the Great Clock of Westminster, and, by extension, for the clock tower that stands at the north end of the Palace of Westminster in London, England.",
+  "image": "poi/big-ben.jpg",
+  "wiki": "Big Ben"
+ },
+ {
+  "name": "Buckingham Palace",
+  "city": "London",
+  "country": "United Kingdom",
+  "type": "Palace",
+  "famous": true,
+  "blurb": "Buckingham Palace is the official residence and administrative headquarters of the monarch of the United Kingdom in London, England.",
+  "image": "poi/buckingham-palace.jpg",
+  "wiki": "Buckingham Palace"
+ },
+ {
+  "name": "British Museum",
+  "city": "London",
+  "country": "United Kingdom",
+  "type": "Museum",
+  "famous": true,
+  "blurb": "The British Museum is a public museum dedicated to human history, art and culture located in the Bloomsbury area of London.",
+  "image": "poi/british-museum.jpg",
+  "wiki": "British Museum"
+ },
+ {
+  "name": "Westminster Abbey",
+  "city": "London",
+  "country": "United Kingdom",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Westminster Abbey, formally titled the Collegiate Church of Saint Peter at Westminster, is an Anglican church in the City of Westminster, London, England.",
+  "image": "poi/westminster-abbey.jpg",
+  "wiki": "Westminster Abbey"
+ },
+ {
+  "name": "London Eye",
+  "city": "London",
+  "country": "United Kingdom",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "The London Eye, originally the Millennium Wheel, is a cantilevered observation wheel on the South Bank of the River Thames in London.",
+  "image": "poi/london-eye.jpg",
+  "wiki": "London Eye"
+ },
+ {
+  "name": "Tower Bridge",
+  "city": "London",
+  "country": "United Kingdom",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "Tower Bridge is a Grade I listed combined bascule, suspension, and, until 1960, cantilever bridge in London, built between 1886 and 1894, designed by Horace Jones and engineered by John Wolfe...",
+  "image": "poi/tower-bridge.jpg",
+  "wiki": "Tower Bridge"
+ },
+ {
+  "name": "Edinburgh Castle",
+  "city": "Edinburgh",
+  "country": "United Kingdom",
+  "type": "Castle",
+  "famous": true,
+  "blurb": "Edinburgh Castle is a historic castle in Edinburgh, Scotland. It stands on Castle Rock, which has been occupied by humans since at least the Iron Age.",
+  "image": "poi/edinburgh-castle.jpg",
+  "wiki": "Edinburgh Castle"
+ },
+ {
+  "name": "Giant's Causeway",
+  "city": "County Antrim",
+  "country": "United Kingdom",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "The Giant's Causeway is an area of approximately 40,000 interlocking basalt columns, the result of an ancient volcanic fissure eruption, part of the North Atlantic Igneous Province active in the...",
+  "image": "poi/giant-s-causeway.jpg",
+  "wiki": "Giant's Causeway"
+ },
+ {
+  "name": "Loch Ness",
+  "city": "Highlands",
+  "country": "United Kingdom",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Loch Ness is a large freshwater loch in the Scottish Highlands. It takes its name from the River Ness, which flows from the northern end.",
+  "image": "poi/loch-ness.jpg",
+  "wiki": "Loch Ness"
+ },
+ {
+  "name": "Cliffs of Moher",
+  "city": "County Clare",
+  "country": "Ireland",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "The Cliffs of Moher are sea cliffs located at the southwestern edge of the Burren region in County Clare, Ireland.",
+  "image": "poi/cliffs-of-moher.jpg",
+  "wiki": "Cliffs of Moher"
+ },
+ {
+  "name": "Trinity College Dublin",
+  "city": "Dublin",
+  "country": "Ireland",
+  "type": "Landmark",
+  "famous": false,
+  "blurb": "The College of the Holy and Undivided Trinity of Queen Elizabeth near Dublin, branded by the board as Trinity College, the University of Dublin, and officially incorporated as Trinity College...",
+  "image": "poi/trinity-college-dublin.jpg",
+  "wiki": "Trinity College Dublin"
+ },
+ {
+  "name": "Guinness Storehouse",
+  "city": "Dublin",
+  "country": "Ireland",
+  "type": "Landmark",
+  "famous": false,
+  "blurb": "Guinness Storehouse is a tourist attraction at St. James's Gate Brewery in Dublin, Ireland. Since opening in 2000, it has received over twenty million visitors.",
+  "image": "poi/guinness-storehouse.jpg",
+  "wiki": "Guinness Storehouse"
+ },
+ {
+  "name": "Neuschwanstein Castle",
+  "city": "Bavaria",
+  "country": "Germany",
+  "type": "Castle",
+  "famous": true,
+  "blurb": "Neuschwanstein Castle is a 19th-century historicist palace on a rugged hill of the foothills of the Alps in the south of Germany, near the border with Austria.",
+  "image": "poi/neuschwanstein-castle.jpg",
+  "wiki": "Neuschwanstein Castle"
+ },
+ {
+  "name": "Brandenburg Gate",
+  "city": "Berlin",
+  "country": "Germany",
+  "type": "Monument",
+  "famous": true,
+  "blurb": "The Brandenburg Gate is an 18th-century neoclassical monument in Berlin, Germany. One of the best-known landmarks of the country, it was erected on the site of a former city gate that marked the...",
+  "image": "poi/brandenburg-gate.jpg",
+  "wiki": "Brandenburg Gate"
+ },
+ {
+  "name": "Reichstag building",
+  "city": "Berlin",
+  "country": "Germany",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "The Reichstag is a historic legislative government building on Platz der Republik in Berlin that is the seat of the Bundestag parliament.",
+  "image": "poi/reichstag-building.jpg",
+  "wiki": "Reichstag building"
+ },
+ {
+  "name": "Cologne Cathedral",
+  "city": "Cologne",
+  "country": "Germany",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Cologne Cathedral is a Catholic cathedral in Cologne, North Rhine-Westphalia, Germany. It is the seat of the Archbishop of Cologne and of the administration of the Archdiocese of Cologne.",
+  "image": "poi/cologne-cathedral.jpg",
+  "wiki": "Cologne Cathedral"
+ },
+ {
+  "name": "Berlin Wall",
+  "city": "Berlin",
+  "country": "Germany",
+  "type": "Monument",
+  "famous": true,
+  "blurb": "The Berlin Wall was a guarded concrete barrier that encircled West Berlin from 1961 to 1989, separating it from East Berlin and the German Democratic Republic.",
+  "image": "poi/berlin-wall.jpg",
+  "wiki": "Berlin Wall"
+ },
+ {
+  "name": "Anne Frank House",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "type": "Museum",
+  "famous": true,
+  "blurb": "The Anne Frank House is a writer's house and biographical museum dedicated to Jewish wartime diarist Anne Frank.",
+  "image": "poi/anne-frank-house.jpg",
+  "wiki": "Anne Frank House"
+ },
+ {
+  "name": "Rijksmuseum",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "type": "Museum",
+  "famous": true,
+  "blurb": "The Rijksmuseum is the national museum of the Netherlands dedicated to Dutch arts and history, located at the Museum Square in the borough of Amsterdam South, close to the Van Gogh Museum, the...",
+  "image": "poi/rijksmuseum.jpg",
+  "wiki": "Rijksmuseum"
+ },
+ {
+  "name": "Van Gogh Museum",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "type": "Museum",
+  "famous": true,
+  "blurb": "The Van Gogh Museum is a Dutch art museum dedicated to the works of Vincent van Gogh and his contemporaries in the Museum Square in Amsterdam South, close to the Stedelijk Museum, the Rijksmuseum,...",
+  "image": "poi/van-gogh-museum.jpg",
+  "wiki": "Van Gogh Museum"
+ },
+ {
+  "name": "Keukenhof Gardens",
+  "city": "Lisse",
+  "country": "Netherlands",
+  "type": "Natural",
+  "famous": false,
+  "blurb": "Keukenhofˌɦɔf]; lit. 'Kitchen garden'), also known as the Garden of Europe, is one of the world's largest flower gardens, situated in the municipality of Lisse, in the Netherlands.",
+  "image": "poi/keukenhof-gardens.jpg",
+  "wiki": "Keukenhof"
+ },
+ {
+  "name": "Atomium",
+  "city": "Brussels",
+  "country": "Belgium",
+  "type": "Monument",
+  "famous": true,
+  "blurb": "The Atomium is a landmark modernist building in Brussels, Belgium, originally constructed as the centrepiece of the 1958 Brussels World's Fair.",
+  "image": "poi/atomium.jpg",
+  "wiki": "Atomium"
+ },
+ {
+  "name": "Grand-Place",
+  "city": "Brussels",
+  "country": "Belgium",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "The Grand-Place or Grote Marktkt] ; \"Big Market\") is the central square of Brussels, Belgium. It is surrounded by opulent Baroque guildhalls of the former Guilds of Brussels and two larger...",
+  "image": "poi/grand-place.jpg",
+  "wiki": "Grand-Place"
+ },
+ {
+  "name": "Manneken Pis",
+  "city": "Brussels",
+  "country": "Belgium",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "Manneken Pis ˈpɪs] ; Dutch for 'Little Pissing Man') is a landmark 55.5 cm bronze fountain sculpture in central Brussels, Belgium, depicting a puer mingens: a nude boy urinating into the...",
+  "image": "poi/manneken-pis.jpg",
+  "wiki": "Manneken Pis"
+ },
+ {
+  "name": "Belfry of Bruges",
+  "city": "Bruges",
+  "country": "Belgium",
+  "type": "Landmark",
+  "famous": false,
+  "blurb": "The Belfry of Bruges is a medieval bell tower in the centre of Bruges, Belgium. One of the city's most prominent symbols, the belfry formerly housed a treasury and the municipal archives and...",
+  "image": "poi/belfry-of-bruges.jpg",
+  "wiki": "Belfry of Bruges"
+ },
+ {
+  "name": "Tower of Hercules",
+  "city": "A Coruna",
+  "country": "Spain",
+  "type": "Ancient",
+  "famous": false,
+  "blurb": "The Tower of Hercules is an ancient Roman lighthouse in A Coruña, Galicia, Spain, overlooking the Atlantic coast.",
+  "image": "poi/tower-of-hercules.jpg",
+  "wiki": "Tower of Hercules"
+ },
+ {
+  "name": "Belem Tower",
+  "city": "Lisbon",
+  "country": "Portugal",
+  "type": "Monument",
+  "famous": true,
+  "blurb": "Belém Tower, officially the Tower of Saint Vincent, is a 16th-century fortification located in Lisbon, Portugal, which served as a point of embarkation and disembarkation for Portuguese explorers...",
+  "image": "poi/belem-tower.jpg",
+  "wiki": "Belém Tower"
+ },
+ {
+  "name": "Jeronimos Monastery",
+  "city": "Lisbon",
+  "country": "Portugal",
+  "type": "Religious",
+  "famous": false,
+  "blurb": "The Jerónimos Monastery or Hieronymites Monastery ʒɨˈɾɔnimuʃ]) is a former monastery of the Order of Saint Jerome near the Tagus river in the parish of Belém, in the Lisbon Municipality, Portugal.",
+  "image": "poi/jeronimos-monastery.jpg",
+  "wiki": "Jerónimos Monastery"
+ },
+ {
+  "name": "Pena Palace",
+  "city": "Sintra",
+  "country": "Portugal",
+  "type": "Palace",
+  "famous": true,
+  "blurb": "The Pena Palace is a Romanticist palace in São Pedro de Penaferrim, in the municipality of Sintra, on the Portuguese Riviera.",
+  "image": "poi/pena-palace.jpg",
+  "wiki": "Pena Palace"
+ },
+ {
+  "name": "Acropolis of Athens",
+  "city": "Athens",
+  "country": "Greece",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "The Acropolis of Athens is an ancient citadel located on a rocky outcrop above the city of Athens, Greece, and contains the remains of several ancient buildings of great architectural and...",
+  "image": "poi/acropolis-of-athens.jpg",
+  "wiki": "Acropolis of Athens"
+ },
+ {
+  "name": "Parthenon",
+  "city": "Athens",
+  "country": "Greece",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "The Parthenon is a former temple on the Athenian Acropolis, Greece, that was dedicated to the goddess Athena.",
+  "image": "poi/parthenon.jpg",
+  "wiki": "Parthenon"
+ },
+ {
+  "name": "Delphi",
+  "city": "Delphi",
+  "country": "Greece",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "Delphi, in legend previously called Pytho, was an ancient sacred precinct in central Greece. It was the seat of Pythia, the high priestess role which was consulted as a major oracle for important...",
+  "image": "poi/delphi.jpg",
+  "wiki": "Delphi"
+ },
+ {
+  "name": "Meteora",
+  "city": "Kalambaka",
+  "country": "Greece",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Meteora is a rock formation in the regional unit of Trikala, in Thessaly, in northwestern Greece, hosting one of the most prominent complexes of Eastern Orthodox monasteries, viewed locally as...",
+  "image": "poi/meteora.jpg",
+  "wiki": "Meteora"
+ },
+ {
+  "name": "Matterhorn",
+  "city": "Zermatt",
+  "country": "Switzerland",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "The Matterhorn is a mountain of the Alps, straddling the main watershed and border between Switzerland and Italy.",
+  "image": "poi/matterhorn.jpg",
+  "wiki": "Matterhorn"
+ },
+ {
+  "name": "Jungfraujoch",
+  "city": "Bernese Alps",
+  "country": "Switzerland",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "The Jungfraujoch is a saddle connecting two major 4000ers of the Bernese Alps: the Jungfrau and the Mönch.",
+  "image": "poi/jungfraujoch.jpg",
+  "wiki": "Jungfraujoch"
+ },
+ {
+  "name": "Chapel Bridge",
+  "city": "Lucerne",
+  "country": "Switzerland",
+  "type": "Landmark",
+  "famous": false,
+  "blurb": "The Kapellbrücke is a covered wooden footbridge spanning the river Reuss diagonally in the city of Lucerne in central Switzerland.",
+  "image": "poi/chapel-bridge.jpg",
+  "wiki": "Chapel Bridge"
+ },
+ {
+  "name": "Schoenbrunn Palace",
+  "city": "Vienna",
+  "country": "Austria",
+  "type": "Palace",
+  "famous": true,
+  "blurb": "Schönbrunn Palace was the main summer residence of the Habsburg rulers, located in Hietzing, the 13th district of Vienna.",
+  "image": "poi/schoenbrunn-palace.jpg",
+  "wiki": "Schönbrunn Palace"
+ },
+ {
+  "name": "St. Stephen's Cathedral",
+  "city": "Vienna",
+  "country": "Austria",
+  "type": "Religious",
+  "famous": false,
+  "blurb": "St. Stephen's Cathedral is a Roman Catholic church in Vienna, Austria, and the mother church of the Archdiocese of Vienna.",
+  "image": "poi/st-stephen-s-cathedral.jpg",
+  "wiki": "St. Stephen's Cathedral, Vienna"
+ },
+ {
+  "name": "Hallstatt",
+  "city": "Hallstatt",
+  "country": "Austria",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "Hallstatt is a small town in the Gmunden District of the Austrian state of Upper Austria. Situated between the southwestern shore of Hallstätter See and the steep slopes of the Dachstein massif,...",
+  "image": "poi/hallstatt.jpg",
+  "wiki": "Hallstatt"
+ },
+ {
+  "name": "Charles Bridge",
+  "city": "Prague",
+  "country": "Czech Republic",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "Charles Bridge is a medieval stone arch bridge that crosses the Vltava river in Prague, Czech Republic.",
+  "image": "poi/charles-bridge.jpg",
+  "wiki": "Charles Bridge"
+ },
+ {
+  "name": "Prague Castle",
+  "city": "Prague",
+  "country": "Czech Republic",
+  "type": "Castle",
+  "famous": true,
+  "blurb": "Prague Castle is a castle complex in Prague, Czech Republic serving as the official residence and workplace of the president of the Czech Republic.",
+  "image": "poi/prague-castle.jpg",
+  "wiki": "Prague Castle"
+ },
+ {
+  "name": "Old Town Square",
+  "city": "Prague",
+  "country": "Czech Republic",
+  "type": "Landmark",
+  "famous": false,
+  "blurb": "Old Town Square is a historic square in the Old Town quarter of Prague, the capital of the Czech Republic.",
+  "image": "poi/old-town-square.jpg",
+  "wiki": "Old Town Square (Prague)"
+ },
+ {
+  "name": "Wieliczka Salt Mine",
+  "city": "Wieliczka",
+  "country": "Poland",
+  "type": "Landmark",
+  "famous": false,
+  "blurb": "The Wieliczka Salt Mine is a salt mine in the town of Wieliczka, near Kraków in southern Poland.",
+  "image": "poi/wieliczka-salt-mine.jpg",
+  "wiki": "Wieliczka Salt Mine"
+ },
+ {
+  "name": "Wawel Castle",
+  "city": "Krakow",
+  "country": "Poland",
+  "type": "Castle",
+  "famous": true,
+  "blurb": "The Wawel Royal Castle and the Wawel Hill on which it sits constitute the most historically and culturally significant site in Poland.",
+  "image": "poi/wawel-castle.jpg",
+  "wiki": "Wawel Castle"
+ },
+ {
+  "name": "Auschwitz-Birkenau",
+  "city": "Oswiecim",
+  "country": "Poland",
+  "type": "Museum",
+  "famous": true,
+  "blurb": "Auschwitz, also known as Oświęcim, was a complex of over 40 concentration and extermination camps operated by Nazi Germany in occupied Poland during World War II and the Holocaust.",
+  "image": "poi/auschwitz-birkenau.jpg",
+  "wiki": "Auschwitz-Birkenau"
+ },
+ {
+  "name": "Red Square",
+  "city": "Moscow",
+  "country": "Russia",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "Red Square is one of the oldest and largest squares in Moscow, Russia. It is in Moscow's historic centre, along the eastern walls of the Kremlin.",
+  "image": "poi/red-square.jpg",
+  "wiki": "Red Square"
+ },
+ {
+  "name": "Saint Basil's Cathedral",
+  "city": "Moscow",
+  "country": "Russia",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "The Cathedral of Vasily the Blessed, commonly known as Saint Basil's Cathedral, is a Russian Orthodox church on Red Square in the historic centre of Moscow.",
+  "image": "poi/saint-basil-s-cathedral.jpg",
+  "wiki": "Saint Basil's Cathedral"
+ },
+ {
+  "name": "Moscow Kremlin",
+  "city": "Moscow",
+  "country": "Russia",
+  "type": "Castle",
+  "famous": true,
+  "blurb": "The Moscow Kremlin, commonly known as the Kremlin, is a fortified complex in Moscow, Russia that is one of the country's most recognizable landmarks.",
+  "image": "poi/moscow-kremlin.jpg",
+  "wiki": "Moscow Kremlin"
+ },
+ {
+  "name": "Hermitage Museum",
+  "city": "Saint Petersburg",
+  "country": "Russia",
+  "type": "Museum",
+  "famous": true,
+  "blurb": "The State Hermitage Museumɨj ɪrmʲɪˈtaʂ]) is a museum of art and culture in Saint Petersburg, Russia, and holds the largest collection of paintings in the world.",
+  "image": "poi/hermitage-museum.jpg",
+  "wiki": "Hermitage Museum"
+ },
+ {
+  "name": "Peterhof Palace",
+  "city": "Saint Petersburg",
+  "country": "Russia",
+  "type": "Palace",
+  "famous": true,
+  "blurb": "The Peterhof Palace is a series of palaces and gardens located in Petergof, Saint Petersburg, Russia, commissioned by Peter the Great as a direct response to the Palace of Versailles by Louis XIV...",
+  "image": "poi/peterhof-palace.jpg",
+  "wiki": "Peterhof Palace"
+ },
+ {
+  "name": "Lake Baikal",
+  "city": "Siberia",
+  "country": "Russia",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Lake Baikal is a rift lake and the deepest lake in the world. It is situated in southern Siberia, Russia, between the federal subjects of Irkutsk Oblast to the northwest and the Republic of...",
+  "image": "poi/lake-baikal.jpg",
+  "wiki": "Lake Baikal"
+ },
+ {
+  "name": "Hagia Sophia",
+  "city": "Istanbul",
+  "country": "Turkey",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Hagia Sophia, officially the Hagia Sophia Grand Mosque, is a mosque and a major cultural and historical site in Istanbul, Turkey.",
+  "image": "poi/hagia-sophia.jpg",
+  "wiki": "Hagia Sophia"
+ },
+ {
+  "name": "Blue Mosque",
+  "city": "Istanbul",
+  "country": "Turkey",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "The Sultan Ahmed Mosque, popularly known as the Blue Mosque, is an Ottoman-era historical imperial mosque located in Istanbul, Turkey.",
+  "image": "poi/blue-mosque.jpg",
+  "wiki": "Blue Mosque, Istanbul"
+ },
+ {
+  "name": "Cappadocia",
+  "city": "Nevsehir",
+  "country": "Turkey",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Cappadocia is a historical region in the Central Anatolia region in Turkey. It is largely in the provinces of Nevşehir, Kayseri, Aksaray, Kırşehir, Sivas and Niğde.",
+  "image": "poi/cappadocia.jpg",
+  "wiki": "Cappadocia"
+ },
+ {
+  "name": "Pamukkale",
+  "city": "Denizli",
+  "country": "Turkey",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Pamukkale, meaning \"cotton castle\" in Turkish, is a natural site in Denizli Province in southwestern Turkey.",
+  "image": "poi/pamukkale.jpg",
+  "wiki": "Pamukkale"
+ },
+ {
+  "name": "Ephesus",
+  "city": "Selcuk",
+  "country": "Turkey",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "Ephesus was an ancient Greek city on the coast of Ionia, in present-day Selçuk in İzmir Province, Turkey.",
+  "image": "poi/ephesus.jpg",
+  "wiki": "Ephesus"
+ },
+ {
+  "name": "Gobekli Tepe",
+  "city": "Sanliurfa",
+  "country": "Turkey",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "Göbekli Tepe is a Neolithic archaeological site in Upper Mesopotamia in modern-day Turkey. The settlement was inhabited from around 9500 BCE to at least 8000 BCE, during the Pre-Pottery Neolithic.",
+  "image": "poi/gobekli-tepe.jpg",
+  "wiki": "Göbekli Tepe"
+ },
+ {
+  "name": "Petra",
+  "city": "Ma'an",
+  "country": "Jordan",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "Petra is an ancient city and archaeological site in southern Jordan. Famous for its rock-cut architecture and water conduit systems, Petra is also called the \"Rose City\" because of the colour of...",
+  "image": "poi/petra.jpg",
+  "wiki": "Petra"
+ },
+ {
+  "name": "Wadi Rum",
+  "city": "Aqaba",
+  "country": "Jordan",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Wadi Rum, is a valley cut into the sandstone and granite rock in southern Jordan, near the border with Saudi Arabia and about 60 km to the east of the city of Aqaba.",
+  "image": "poi/wadi-rum.jpg",
+  "wiki": "Wadi Rum"
+ },
+ {
+  "name": "Dead Sea",
+  "city": "Jordan Valley",
+  "country": "Jordan",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "The Dead Sea, also known by other names, is a landlocked salt lake bordered by Jordan to the east, the West Bank to the west and Israel to the southwest.",
+  "image": "poi/dead-sea.jpg",
+  "wiki": "Dead Sea"
+ },
+ {
+  "name": "Masada",
+  "city": "Dead Sea",
+  "country": "Israel",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "Masada is a mountain-top fortress complex in the Judaean Desert, overlooking the western shore of the Dead Sea in southeastern Israel.",
+  "image": "poi/masada.jpg",
+  "wiki": "Masada"
+ },
+ {
+  "name": "Western Wall",
+  "city": "Jerusalem",
+  "country": "Israel",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "The Western Wall is an ancient retaining wall of the built-up hill known to Jews and Christians as the Temple Mount of Jerusalem.",
+  "image": "poi/western-wall.jpg",
+  "wiki": "Western Wall"
+ },
+ {
+  "name": "Dome of the Rock",
+  "city": "Jerusalem",
+  "country": "Israel",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "The Dome of the Rock is an octagonal Islamic shrine at the center of the Al-Aqsa mosque compound on the Temple Mount in the Old City of Jerusalem.",
+  "image": "poi/dome-of-the-rock.jpg",
+  "wiki": "Dome of the Rock"
+ },
+ {
+  "name": "Church of the Holy Sepulchre",
+  "city": "Jerusalem",
+  "country": "Israel",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "The Church of the Holy Sepulchre, also known as the Church of the Resurrection, is a fourth-century church in the Christian Quarter of the Old City of Jerusalem.",
+  "image": "poi/church-of-the-holy-sepulchre.jpg",
+  "wiki": "Church of the Holy Sepulchre"
+ },
+ {
+  "name": "Burj Khalifa",
+  "city": "Dubai",
+  "country": "United Arab Emirates",
+  "type": "Modern",
+  "famous": true,
+  "blurb": "The Burj Khalifa is a megatall skyscraper in Dubai, United Arab Emirates. Designed by Skidmore, Owings & Merrill, it is the world's tallest structure, with a total height of 829.8 m and a roof...",
+  "image": "poi/burj-khalifa.jpg",
+  "wiki": "Burj Khalifa"
+ },
+ {
+  "name": "Sheikh Zayed Mosque",
+  "city": "Abu Dhabi",
+  "country": "United Arab Emirates",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "The Sheikh Zayed Grand Mosque is a mosque located in Abu Dhabi, the capital city of the United Arab Emirates.",
+  "image": "poi/sheikh-zayed-mosque.jpg",
+  "wiki": "Sheikh Zayed Grand Mosque"
+ },
+ {
+  "name": "Palm Jumeirah",
+  "city": "Dubai",
+  "country": "United Arab Emirates",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "The Palm Jumeirah, also known as the Palm Islands, is an archipelago of artificial islands on the Persian Gulf in Jumeirah, Dubai, United Arab Emirates.",
+  "image": "poi/palm-jumeirah.jpg",
+  "wiki": "Palm Jumeirah"
+ },
+ {
+  "name": "Burj Al Arab",
+  "city": "Dubai",
+  "country": "United Arab Emirates",
+  "type": "Modern",
+  "famous": true,
+  "blurb": "The Jumeirah Burj Al Arab, commonly known as Burj Al Arab, is a luxury hotel in Dubai, United Arab Emirates.",
+  "image": "poi/burj-al-arab.jpg",
+  "wiki": "Burj Al Arab"
+ },
+ {
+  "name": "Great Pyramid of Giza",
+  "city": "Giza",
+  "country": "Egypt",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "The Great Pyramid of Giza is the largest of the Egyptian pyramids and the most famous landmark of the Giza pyramid complex in Giza, Egypt.",
+  "image": "poi/great-pyramid-of-giza.jpg",
+  "wiki": "Great Pyramid of Giza"
+ },
+ {
+  "name": "Great Sphinx of Giza",
+  "city": "Giza",
+  "country": "Egypt",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "The Great Sphinx of Giza is a limestone statue of a resting sphinx, a mythical creature with the head of a human and the body of a lion.",
+  "image": "poi/great-sphinx-of-giza.jpg",
+  "wiki": "Great Sphinx of Giza"
+ },
+ {
+  "name": "Karnak Temple",
+  "city": "Luxor",
+  "country": "Egypt",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "The Karnak Temple Complex, commonly known as Karnak, comprises a vast mix of temples, pylons, chapels, and other buildings near Luxor, Egypt.",
+  "image": "poi/karnak-temple.jpg",
+  "wiki": "Karnak"
+ },
+ {
+  "name": "Abu Simbel",
+  "city": "Aswan",
+  "country": "Egypt",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "Abu Simbel is a historic site comprising two massive rock-cut temples in the village of Abu Simbel, Aswan Governorate, Upper Egypt, near the border with Sudan.",
+  "image": "poi/abu-simbel.jpg",
+  "wiki": "Abu Simbel"
+ },
+ {
+  "name": "Valley of the Kings",
+  "city": "Luxor",
+  "country": "Egypt",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "The Valley of the Kings, also known as the Valley of the Gates of the Kings, is an area in Egypt where, for a period of nearly 500 years from the Eighteenth Dynasty to the Twentieth Dynasty,...",
+  "image": "poi/valley-of-the-kings.jpg",
+  "wiki": "Valley of the Kings"
+ },
+ {
+  "name": "Bibliotheca Alexandrina",
+  "city": "Alexandria",
+  "country": "Egypt",
+  "type": "Modern",
+  "famous": false,
+  "blurb": "The Bibliotheca Alexandrinat eskendeˈɾejjæ]) is a library and cultural center in Alexandria, Egypt.",
+  "image": "poi/bibliotheca-alexandrina.jpg",
+  "wiki": "Bibliotheca Alexandrina"
+ },
+ {
+  "name": "Jemaa el-Fnaa",
+  "city": "Marrakesh",
+  "country": "Morocco",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "Jemaa el-Fnaa, also Jemaa el-Fna, Djema el-Fna or Djemaa el-Fnaa, is a square and market place in the medina quarter of Marrakesh, Morocco.",
+  "image": "poi/jemaa-el-fnaa.jpg",
+  "wiki": "Jemaa el-Fnaa"
+ },
+ {
+  "name": "Hassan II Mosque",
+  "city": "Casablanca",
+  "country": "Morocco",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "The Hassan II Mosque is a mosque in Casablanca, Morocco. It is the second largest mosque in Africa and one of the largest mosques in the world.",
+  "image": "poi/hassan-ii-mosque.jpg",
+  "wiki": "Hassan II Mosque"
+ },
+ {
+  "name": "Chefchaouen",
+  "city": "Chefchaouen",
+  "country": "Morocco",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "Chefchaouen is a city in northwest Morocco. It is the chief town of the province of the same name and is noted for its buildings in shades of blue, for which it is nicknamed the \"Blue City\".",
+  "image": "poi/chefchaouen.jpg",
+  "wiki": "Chefchaouen"
+ },
+ {
+  "name": "Victoria Falls",
+  "city": "Livingstone",
+  "country": "Zambia",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Victoria Falls is a waterfall on the Zambezi River, located on the border between Zambia and Zimbabwe.",
+  "image": "poi/victoria-falls.jpg",
+  "wiki": "Victoria Falls"
+ },
+ {
+  "name": "Table Mountain",
+  "city": "Cape Town",
+  "country": "South Africa",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Table Mountain is a flat-topped mountain forming a prominent landmark overlooking the city of Cape Town in South Africa.",
+  "image": "poi/table-mountain.jpg",
+  "wiki": "Table Mountain"
+ },
+ {
+  "name": "Robben Island",
+  "city": "Cape Town",
+  "country": "South Africa",
+  "type": "Museum",
+  "famous": true,
+  "blurb": "Robben Island is an island in Table Bay, 6.9 kilometers west of the coast of Bloubergstrand, north of Cape Town, South Africa.",
+  "image": "poi/robben-island.jpg",
+  "wiki": "Robben Island"
+ },
+ {
+  "name": "Kruger National Park",
+  "city": "Mpumalanga",
+  "country": "South Africa",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Kruger National Parkər]) is a national park in South Africa covering an area of 19,623 km2 in the provinces of Limpopo and Mpumalanga in the country's northeast.",
+  "image": "poi/kruger-national-park.jpg",
+  "wiki": "Kruger National Park"
+ },
+ {
+  "name": "Serengeti National Park",
+  "city": "Serengeti",
+  "country": "Tanzania",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "The Serengeti is a geographical region in Africa, spanning the Mara and Arusha Regions of Tanzania and extending to southwestern Kenya.",
+  "image": "poi/serengeti-national-park.jpg",
+  "wiki": "Serengeti"
+ },
+ {
+  "name": "Mount Kilimanjaro",
+  "city": "Kilimanjaro",
+  "country": "Tanzania",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Mount Kilimanjaro is a large dormant stratovolcano in Tanzania. It is the highest mountain in Africa and the highest free-standing mountain above sea level in the world, at 5,895 m above sea level...",
+  "image": "poi/mount-kilimanjaro.jpg",
+  "wiki": "Mount Kilimanjaro"
+ },
+ {
+  "name": "Ngorongoro Crater",
+  "city": "Arusha",
+  "country": "Tanzania",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Ngorongoro Conservation Area is a protected area and a UNESCO World Heritage Site located in Ngorongoro District, 180 km west of Arusha City in Arusha Region, within the Crater Highlands...",
+  "image": "poi/ngorongoro-crater.jpg",
+  "wiki": "Ngorongoro Conservation Area"
+ },
+ {
+  "name": "Pyramids of Meroe",
+  "city": "Meroe",
+  "country": "Sudan",
+  "type": "Ancient",
+  "famous": false,
+  "blurb": "Meroë was an ancient city on the east bank of the Nile about 6 km north-east of the Kabushiya station, which is 35 km north-east of Shendi, Sudan, about 200 km north-east of Khartoum.",
+  "image": "poi/pyramids-of-meroe.jpg",
+  "wiki": "Meroë"
+ },
+ {
+  "name": "Rock-Hewn Churches of Lalibela",
+  "city": "Lalibela",
+  "country": "Ethiopia",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "The eleven Rock-hewn Churches of Lalibela are monolithic churches located in the western Ethiopian Highlands near the town of Lalibela, named after the late-12th and early-13th century King Gebre...",
+  "image": "poi/rock-hewn-churches-of-lalibela.jpg",
+  "wiki": "Rock-Hewn Churches, Lalibela"
+ },
+ {
+  "name": "Great Mosque of Djenne",
+  "city": "Djenne",
+  "country": "Mali",
+  "type": "Religious",
+  "famous": false,
+  "blurb": "The Great Mosque of Djenné in the Sudano-Sahelian architectural style is the largest adobe brick building in the world.",
+  "image": "poi/great-mosque-of-djenne.jpg",
+  "wiki": "Great Mosque of Djenné"
+ },
+ {
+  "name": "Timbuktu",
+  "city": "Timbuktu",
+  "country": "Mali",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "Timbuktu is a city in Mali, situated 20 kilometres north of the Niger River. It is the capital of the Tombouctou Region, one of the 19 administrative regions of Mali, with a population of around...",
+  "image": "poi/timbuktu.jpg",
+  "wiki": "Timbuktu"
+ },
+ {
+  "name": "Cape Coast Castle",
+  "city": "Cape Coast",
+  "country": "Ghana",
+  "type": "Museum",
+  "famous": false,
+  "blurb": "Cape Coast Castle is one of about forty \"slave castles\", or large commercial forts, built on the Gold Coast of West Africa by European traders.",
+  "image": "poi/cape-coast-castle.jpg",
+  "wiki": "Cape Coast Castle"
+ },
+ {
+  "name": "Taj Mahal",
+  "city": "Agra",
+  "country": "India",
+  "type": "Monument",
+  "famous": true,
+  "blurb": "The Taj Mahall]; lit. 'Crown of the Palace') is an ivory-white marble mausoleum on the right bank of the river Yamuna in Agra, Uttar Pradesh, India.",
+  "image": "poi/taj-mahal.jpg",
+  "wiki": "Taj Mahal"
+ },
+ {
+  "name": "Red Fort",
+  "city": "Delhi",
+  "country": "India",
+  "type": "Castle",
+  "famous": true,
+  "blurb": "The Red Fort is a historic Mughal fort located in the Old Delhi area of Delhi, India. Serving as the main residence of the Mughal emperors, it was commissioned by Emperor Shah Jahan on the 12th of...",
+  "image": "poi/red-fort.jpg",
+  "wiki": "Red Fort"
+ },
+ {
+  "name": "Qutb Minar",
+  "city": "Delhi",
+  "country": "India",
+  "type": "Monument",
+  "famous": true,
+  "blurb": "The Qutb Minar, also spelled Qutub Minar and Qutab Minar, is a minaret and victory tower, built during the Delhi sultanate, and comprising the Qutb complex, a UNESCO World Heritage Site in...",
+  "image": "poi/qutb-minar.jpg",
+  "wiki": "Qutb Minar"
+ },
+ {
+  "name": "Hawa Mahal",
+  "city": "Jaipur",
+  "country": "India",
+  "type": "Palace",
+  "famous": true,
+  "blurb": "The Hawa Mahal is a palace in the city of Jaipur, Rajasthan, India. Built from red and pink sandstone, it is on the edge of the City Palace, Jaipur, and extends to the Zenana, or women's chambers.",
+  "image": "poi/hawa-mahal.jpg",
+  "wiki": "Hawa Mahal"
+ },
+ {
+  "name": "Amber Fort",
+  "city": "Jaipur",
+  "country": "India",
+  "type": "Castle",
+  "famous": true,
+  "blurb": "Amer Fort or Amber Fort is a fort located in Amer, Rajasthan, India. Amer is a town with an area of 4 square kilometres located 11 kilometres from Jaipur, the capital of Rajasthan.",
+  "image": "poi/amber-fort.jpg",
+  "wiki": "Amber Fort"
+ },
+ {
+  "name": "Gateway of India",
+  "city": "Mumbai",
+  "country": "India",
+  "type": "Monument",
+  "famous": true,
+  "blurb": "The Gateway of India is an arch-monument, completed in 1924, on the waterfront of Mumbai, Maharashtra, India.",
+  "image": "poi/gateway-of-india.jpg",
+  "wiki": "Gateway of India"
+ },
+ {
+  "name": "Ellora Caves",
+  "city": "Aurangabad",
+  "country": "India",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "The Kailasha or Kailasha-natha temple is the largest of the rock-cut Hindu temples at the Ellora Caves in Chhatrapati Sambhaji Nagar district of Maharashtra, India.",
+  "image": "poi/ellora-caves.jpg",
+  "wiki": "Kailasa Temple, Ellora"
+ },
+ {
+  "name": "Ajanta Caves",
+  "city": "Aurangabad",
+  "country": "India",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "The Ajanta Caves are 30 rock-cut Buddhist cave monuments dating from the second century BCE to about 480 CE in Aurangabad district of Maharashtra state in India.",
+  "image": "poi/ajanta-caves.jpg",
+  "wiki": "Ajanta Caves"
+ },
+ {
+  "name": "Konark Sun Temple",
+  "city": "Konark",
+  "country": "India",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Konark Sun Temple is a 13th-century CE Hindu Sun temple at Konark about 35 kilometres northeast from Puri city on the coastline in Puri district, Odisha, India.",
+  "image": "poi/konark-sun-temple.jpg",
+  "wiki": "Konark Sun Temple"
+ },
+ {
+  "name": "Golden Temple",
+  "city": "Amritsar",
+  "country": "India",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "The Golden Temple is a gurdwara located in Amritsar, Punjab, India. It is the pre-eminent spiritual site of Sikhism and its holiest site.",
+  "image": "poi/golden-temple.jpg",
+  "wiki": "Golden Temple"
+ },
+ {
+  "name": "Mahabodhi Temple",
+  "city": "Bodh Gaya",
+  "country": "India",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "The Mahabodhi Temple or the Mahābodhi Mahāvihāra, is a restored Buddhist temple in Bodh Gaya, Bihar, India, marking the location where the Buddha is said to have attained enlightenment, according...",
+  "image": "poi/mahabodhi-temple.jpg",
+  "wiki": "Mahabodhi Temple"
+ },
+ {
+  "name": "Masjid al-Haram",
+  "city": "Mecca",
+  "country": "Saudi Arabia",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Masjid al-Haram, also known as the Great Mosque of Mecca, is a mosque in Mecca, Saudi Arabia, serving as the holiest and most important mosque in Islam.",
+  "image": "poi/masjid-al-haram.jpg",
+  "wiki": "Great Mosque of Mecca"
+ },
+ {
+  "name": "Al-Masjid an-Nabawi",
+  "city": "Medina",
+  "country": "Saudi Arabia",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "The Prophet's Mosque is the second mosque built by the Islamic prophet Muhammad in Medina, after the Quba Mosque, as well as the second largest mosque and holiest site in Islam, after the Masjid...",
+  "image": "poi/al-masjid-an-nabawi.jpg",
+  "wiki": "Al-Masjid an-Nabawi"
+ },
+ {
+  "name": "Sigiriya",
+  "city": "Dambulla",
+  "country": "Sri Lanka",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "Sigiriya or Sinhagiri is an ancient rock fortress located in the northern Matale District near the town of Dambulla in the Central Province, Sri Lanka.",
+  "image": "poi/sigiriya.jpg",
+  "wiki": "Sigiriya"
+ },
+ {
+  "name": "Angkor Wat",
+  "city": "Siem Reap",
+  "country": "Cambodia",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Angkor Wat is a Theravada Buddhist temple complex, originally built as a Vaishnava Hindu temple, in Siem Reap, Cambodia.",
+  "image": "poi/angkor-wat.jpg",
+  "wiki": "Angkor Wat"
+ },
+ {
+  "name": "Bayon Temple",
+  "city": "Siem Reap",
+  "country": "Cambodia",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "The Bayon is a richly decorated Theravada Buddhist temple of the Khmer Empire located at Angkor in Cambodia.",
+  "image": "poi/bayon-temple.jpg",
+  "wiki": "Bayon"
+ },
+ {
+  "name": "Bagan",
+  "city": "Bagan",
+  "country": "Myanmar",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "Bagan is a medieval city and a UNESCO World Heritage Site in the Mandalay Region of Myanmar. From the 9th to 13th centuries, the city was the capital of the Pagan Kingdom, the first kingdom that...",
+  "image": "poi/bagan.jpg",
+  "wiki": "Bagan"
+ },
+ {
+  "name": "Shwedagon Pagoda",
+  "city": "Yangon",
+  "country": "Myanmar",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "The Shwedagon Pagoda, officially named Shwedagon Zedi Daw, and also known as the Great Dagon Pagoda and the Golden Pagoda, Kyaik Dagon is a gilded stupa located in Yangon, Myanmar.",
+  "image": "poi/shwedagon-pagoda.jpg",
+  "wiki": "Shwedagon Pagoda"
+ },
+ {
+  "name": "Grand Palace",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "type": "Palace",
+  "famous": true,
+  "blurb": "The Grand Palace is a complex of buildings at the heart of Bangkok, Thailand. The palace has been the official residence of the Kings of Siam since 1782.",
+  "image": "poi/grand-palace.jpg",
+  "wiki": "Grand Palace"
+ },
+ {
+  "name": "Wat Arun",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Wat Arun Ratchawararam Ratchawaramahawihan or Wat Arun is a Buddhist temple in the Bangkok Yai district of Bangkok, Thailand.",
+  "image": "poi/wat-arun.jpg",
+  "wiki": "Wat Arun"
+ },
+ {
+  "name": "Wat Pho",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Wat Pho, also spelled Wat Po, is a Buddhist temple complex in the Phra Nakhon District, Bangkok, Thailand.",
+  "image": "poi/wat-pho.jpg",
+  "wiki": "Wat Pho"
+ },
+ {
+  "name": "Phi Phi Islands",
+  "city": "Krabi",
+  "country": "Thailand",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "The Phi Phi Islands are an island group in Thailand located in the Strait of Malacca between the large island of Phuket and the Straitscoast in the Krabi Province.",
+  "image": "poi/phi-phi-islands.jpg",
+  "wiki": "Phi Phi Islands"
+ },
+ {
+  "name": "Ha Long Bay",
+  "city": "Quang Ninh",
+  "country": "Vietnam",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Hạ Long Bay or Halong Bay is a bay located in Northeastern Vietnam, administered by the city of Quảng Ninh.",
+  "image": "poi/ha-long-bay.jpg",
+  "wiki": "Ha Long Bay"
+ },
+ {
+  "name": "Hoi An Ancient Town",
+  "city": "Hoi An",
+  "country": "Vietnam",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "Hoi An Ancient Town is a heritage site and ancient trading post located in Hoi An, which served as an important trading post for foreign traders to Vietnam from the 15th until the 19th century,...",
+  "image": "poi/hoi-an-ancient-town.jpg",
+  "wiki": "Hoi An Ancient Town"
+ },
+ {
+  "name": "Forbidden City",
+  "city": "Beijing",
+  "country": "China",
+  "type": "Palace",
+  "famous": true,
+  "blurb": "The Forbidden City is the imperial palace complex in the center of the Imperial City in Beijing, China.",
+  "image": "poi/forbidden-city.jpg",
+  "wiki": "Forbidden City"
+ },
+ {
+  "name": "Great Wall of China",
+  "city": "Huairou",
+  "country": "China",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "The Great Wall of China is a series of fortifications in China. They were built across the historical northern borders of ancient Chinese states and Imperial China as protection against various...",
+  "image": "poi/great-wall-of-china.jpg",
+  "wiki": "Great Wall of China"
+ },
+ {
+  "name": "Temple of Heaven",
+  "city": "Beijing",
+  "country": "China",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "The Temple of Heaven is a complex of imperial religious Confucian buildings situated in the southeastern part of central Beijing.",
+  "image": "poi/temple-of-heaven.jpg",
+  "wiki": "Temple of Heaven"
+ },
+ {
+  "name": "Terracotta Army",
+  "city": "Xi'an",
+  "country": "China",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "The Terracotta Army is a collection of terracotta sculptures depicting the armies of Qin Shi Huang, the first emperor of China.",
+  "image": "poi/terracotta-army.jpg",
+  "wiki": "Terracotta Army"
+ },
+ {
+  "name": "The Bund",
+  "city": "Shanghai",
+  "country": "China",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "The Bund is a waterfront area and a protected historical district in central Shanghai. The area centers on a section of Zhongshan Road within the former Shanghai International Settlement, which...",
+  "image": "poi/the-bund.jpg",
+  "wiki": "The Bund"
+ },
+ {
+  "name": "Potala Palace",
+  "city": "Lhasa",
+  "country": "China",
+  "type": "Palace",
+  "famous": true,
+  "blurb": "Potala Palace is a museum complex in Lhasa, the capital of the Tibet Autonomous Region of China.",
+  "image": "poi/potala-palace.jpg",
+  "wiki": "Potala Palace"
+ },
+ {
+  "name": "Mount Everest",
+  "city": "Khumbu",
+  "country": "Nepal",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Mount Everest is the highest mountain on Earth above sea level. It lies in the Mahalangur Himal sub-range of the Himalayas and marks part of the China–Nepal border at its summit.",
+  "image": "poi/mount-everest.jpg",
+  "wiki": "Mount Everest"
+ },
+ {
+  "name": "Pashupatinath Temple",
+  "city": "Kathmandu",
+  "country": "Nepal",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Pashupatinath Temple is a Hindu temple dedicated to Pashupati, considered a manifestation of Shiva.",
+  "image": "poi/pashupatinath-temple.jpg",
+  "wiki": "Pashupatinath Temple"
+ },
+ {
+  "name": "Boudhanath Stupa",
+  "city": "Kathmandu",
+  "country": "Nepal",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Boudha Stupa, Boudhanath Stupa, also known as Khasti Chaitya or Khāsa Chaitya, is a stupa and major spiritual landmark seen as the embodiment of the enlightened mind of all the Buddhas.",
+  "image": "poi/boudhanath-stupa.jpg",
+  "wiki": "Boudhanath"
+ },
+ {
+  "name": "Tiger's Nest Monastery",
+  "city": "Paro",
+  "country": "Bhutan",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Paro Taktsang is a sacred Vajrayana Himalayan Buddhist site located in the cliffside of the upper Paro valley in Bhutan.",
+  "image": "poi/tiger-s-nest-monastery.jpg",
+  "wiki": "Tiger's Nest"
+ },
+ {
+  "name": "Petronas Towers",
+  "city": "Kuala Lumpur",
+  "country": "Malaysia",
+  "type": "Modern",
+  "famous": true,
+  "blurb": "The Petronas Towers, also known as the Petronas Twin Towers and colloquially the KLCC Twin Towers, are an interlinked pair of 88-storey supertall skyscrapers in Kuala Lumpur, Malaysia, standing at...",
+  "image": "poi/petronas-towers.jpg",
+  "wiki": "Petronas Towers"
+ },
+ {
+  "name": "Marina Bay Sands",
+  "city": "Singapore",
+  "country": "Singapore",
+  "type": "Modern",
+  "famous": true,
+  "blurb": "Marina Bay Sands is an integrated resort fronting Marina Bay in Singapore and a landmark of the city.",
+  "image": "poi/marina-bay-sands.jpg",
+  "wiki": "Marina Bay Sands"
+ },
+ {
+  "name": "Gardens by the Bay",
+  "city": "Singapore",
+  "country": "Singapore",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "The Gardens by the Bay is an urban park spanning 105 hectares in the Central Region of Singapore, adjacent to the Marina Reservoir.",
+  "image": "poi/gardens-by-the-bay.jpg",
+  "wiki": "Gardens by the Bay"
+ },
+ {
+  "name": "Borobudur",
+  "city": "Magelang",
+  "country": "Indonesia",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Borobudur, also transcribed Barabudur, is a 9th-century Mahayana Buddhist temple in Magelang Regency, near the town of Muntilan, northwest of the city of Yogyakarta, in Central Java, Indonesia.",
+  "image": "poi/borobudur.jpg",
+  "wiki": "Borobudur"
+ },
+ {
+  "name": "Prambanan",
+  "city": "Yogyakarta",
+  "country": "Indonesia",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Prambanan is a 9th-century Hindu temple compound in the Special Region of Yogyakarta, in southern Java, Indonesia, dedicated to the Trimūrti, the expression of God as the Creator, the Preserver,...",
+  "image": "poi/prambanan.jpg",
+  "wiki": "Prambanan"
+ },
+ {
+  "name": "Tanah Lot",
+  "city": "Bali",
+  "country": "Indonesia",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Tanah Lot is a rock formation off the Indonesian island of Bali. It is home to the ancient Hindu pilgrimage temple Pura Tanah Lot, a popular tourist and cultural icon for photography.",
+  "image": "poi/tanah-lot.jpg",
+  "wiki": "Tanah Lot"
+ },
+ {
+  "name": "Komodo National Park",
+  "city": "Komodo",
+  "country": "Indonesia",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Komodo National Park is a national park in Indonesia within the Lesser Sunda Islands in the border region between the provinces of East Nusa Tenggara and West Nusa Tenggara.",
+  "image": "poi/komodo-national-park.jpg",
+  "wiki": "Komodo National Park"
+ },
+ {
+  "name": "Raja Ampat",
+  "city": "West Papua",
+  "country": "Indonesia",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Raja Ampatampat̪̚]), or the Four Kings, is an archipelago located off the northwest tip of Bird's Head Peninsula, Southwest Papua province, Indonesia.",
+  "image": "poi/raja-ampat.jpg",
+  "wiki": "Raja Ampat Islands"
+ },
+ {
+  "name": "Himeji Castle",
+  "city": "Himeji",
+  "country": "Japan",
+  "type": "Castle",
+  "famous": true,
+  "blurb": "Himeji Castle is a hilltop Japanese castle complex situated in Himeji, a city in Hyōgo Prefecture, Japan.",
+  "image": "poi/himeji-castle.jpg",
+  "wiki": "Himeji Castle"
+ },
+ {
+  "name": "Fushimi Inari Shrine",
+  "city": "Kyoto",
+  "country": "Japan",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Fushimi Inari-taisha is the head shrine of the kami Inari, located in Fushimi-ku, Kyoto, Japan.",
+  "image": "poi/fushimi-inari-shrine.jpg",
+  "wiki": "Fushimi Inari-taisha"
+ },
+ {
+  "name": "Kinkaku-ji",
+  "city": "Kyoto",
+  "country": "Japan",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Kinkaku-ji, officially named Rokuon-ji, is a Zen Buddhist temple in Kyoto, Japan and a tourist attraction.",
+  "image": "poi/kinkaku-ji.jpg",
+  "wiki": "Kinkaku-ji"
+ },
+ {
+  "name": "Mount Fuji",
+  "city": "Honshu",
+  "country": "Japan",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Mount Fuji is an active stratovolcano located on the Japanese island of Honshu, with a summit elevation of 3,776.24 m.",
+  "image": "poi/mount-fuji.jpg",
+  "wiki": "Mount Fuji"
+ },
+ {
+  "name": "Senso-ji",
+  "city": "Tokyo",
+  "country": "Japan",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Sensō-ji, also known as Asakusa Kannon), is an ancient Buddhist temple in Asakusa, Tokyo, Japan.",
+  "image": "poi/senso-ji.jpg",
+  "wiki": "Sensō-ji"
+ },
+ {
+  "name": "Tokyo Skytree",
+  "city": "Tokyo",
+  "country": "Japan",
+  "type": "Modern",
+  "famous": true,
+  "blurb": "Tokyo Skytree, a.k.a Tokyo Sky Tree, is a broadcasting and observation tower, located in Sumida, Tokyo, Japan.",
+  "image": "poi/tokyo-skytree.jpg",
+  "wiki": "Tokyo Skytree"
+ },
+ {
+  "name": "Shibuya Crossing",
+  "city": "Tokyo",
+  "country": "Japan",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "Shibuya Scramble Crossing, commonly known as Shibuya Crossing, is a scramble crossing in Shibuya, Tokyo, Japan.",
+  "image": "poi/shibuya-crossing.jpg",
+  "wiki": "Shibuya Crossing"
+ },
+ {
+  "name": "Itsukushima Shrine",
+  "city": "Hiroshima",
+  "country": "Japan",
+  "type": "Religious",
+  "famous": true,
+  "blurb": "Itsukushima Shrine is a Shinto shrine on the island of Itsukushima, best known for its \"floating\" torii.",
+  "image": "poi/itsukushima-shrine.jpg",
+  "wiki": "Itsukushima Shrine"
+ },
+ {
+  "name": "Gyeongbokgung Palace",
+  "city": "Seoul",
+  "country": "South Korea",
+  "type": "Palace",
+  "famous": true,
+  "blurb": "Gyeongbokgung is a former royal palace in Seoul, South Korea. Established in 1395, it was the first royal palace of the Joseon dynasty, and is now one of the most significant tourist attractions...",
+  "image": "poi/gyeongbokgung-palace.jpg",
+  "wiki": "Gyeongbokgung"
+ },
+ {
+  "name": "Bukchon Hanok Village",
+  "city": "Seoul",
+  "country": "South Korea",
+  "type": "Landmark",
+  "famous": false,
+  "blurb": "Bukchon Hanok Village is a residential neighborhood in Jongno District, Seoul, South Korea. It has many restored traditional Korean houses, called hanok.",
+  "image": "poi/bukchon-hanok-village.jpg",
+  "wiki": "Bukchon Hanok Village"
+ },
+ {
+  "name": "Jeju Island",
+  "city": "Jeju",
+  "country": "South Korea",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Jeju Island is South Korea's largest island, covering an area of 1,833.2 km2, which is 1.83% of the total area of the country.",
+  "image": "poi/jeju-island.jpg",
+  "wiki": "Jeju Island"
+ },
+ {
+  "name": "Uluru",
+  "city": "Northern Territory",
+  "country": "Australia",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Uluru, also known as Ayers Rock and officially gazetted as Uluru / Ayers Rock, is a large sandstone monolith.",
+  "image": "poi/uluru.jpg",
+  "wiki": "Uluru"
+ },
+ {
+  "name": "Sydney Opera House",
+  "city": "Sydney",
+  "country": "Australia",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "The Sydney Opera House is a multi-venue performing arts centre in Sydney, New South Wales, Australia.",
+  "image": "poi/sydney-opera-house.jpg",
+  "wiki": "Sydney Opera House"
+ },
+ {
+  "name": "Sydney Harbour Bridge",
+  "city": "Sydney",
+  "country": "Australia",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "The Sydney Harbour Bridge is a steel through arch bridge in Sydney, New South Wales, Australia, spanning Sydney Harbour from the central business district to the North Shore.",
+  "image": "poi/sydney-harbour-bridge.jpg",
+  "wiki": "Sydney Harbour Bridge"
+ },
+ {
+  "name": "Great Barrier Reef",
+  "city": "Queensland",
+  "country": "Australia",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "The Great Barrier Reef is the world's largest coral reef system, composed of over 2,900 individual reefs and 900 islands stretching for over 2,300 kilometres over an area of approximately 344,400...",
+  "image": "poi/great-barrier-reef.jpg",
+  "wiki": "Great Barrier Reef"
+ },
+ {
+  "name": "Bondi Beach",
+  "city": "Sydney",
+  "country": "Australia",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Bondi Beach is a beach and the surrounding suburb in Sydney, New South Wales, Australia. Bondi Beach is located 7 kilometres east of the Sydney central business district, in the local government...",
+  "image": "poi/bondi-beach.jpg",
+  "wiki": "Bondi Beach"
+ },
+ {
+  "name": "Twelve Apostles",
+  "city": "Victoria",
+  "country": "Australia",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "The Twelve Apostles are a collection of limestone stacks off the shore of Port Campbell National Park, by the Great Ocean Road in Victoria, Australia.",
+  "image": "poi/twelve-apostles.jpg",
+  "wiki": "The Twelve Apostles"
+ },
+ {
+  "name": "Milford Sound",
+  "city": "Fiordland",
+  "country": "New Zealand",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Milford Sound is a fiord in the south west of New Zealand's South Island within Fiordland National Park, Piopiotahi Marine Reserve, and the Te Wahipounamu World Heritage site.",
+  "image": "poi/milford-sound.jpg",
+  "wiki": "Milford Sound"
+ },
+ {
+  "name": "Hobbiton",
+  "city": "Matamata",
+  "country": "New Zealand",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "The Hobbiton Movie Set is a significant location used for The Lord of the Rings film trilogy and The Hobbit film trilogy, serving as a stand-in for the town of Hobbiton in the Shire in both trilogies.",
+  "image": "poi/hobbiton.jpg",
+  "wiki": "Hobbiton Movie Set"
+ },
+ {
+  "name": "Waitomo Glowworm Caves",
+  "city": "Waitomo",
+  "country": "New Zealand",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "The Waitomo Glowworm Cave is a cave with several large chambers at Waitomo in the North Island of New Zealand.",
+  "image": "poi/waitomo-glowworm-caves.jpg",
+  "wiki": "Waitomo Glowworm Caves"
+ },
+ {
+  "name": "Sky Tower",
+  "city": "Auckland",
+  "country": "New Zealand",
+  "type": "Modern",
+  "famous": false,
+  "blurb": "The Sky Tower is a telecommunications and observation tower in Auckland, New Zealand. Located at the corner of Victoria and Federal Streets within the city's CBD, it is 328 metres tall, as...",
+  "image": "poi/sky-tower.jpg",
+  "wiki": "Sky Tower (Auckland)"
+ },
+ {
+  "name": "Statue of Liberty",
+  "city": "New York City",
+  "country": "United States",
+  "type": "Monument",
+  "famous": true,
+  "blurb": "The Statue of Liberty is a colossal neoclassical sculpture of a robed and crowned woman located on Liberty Island, part of New York City, in New York Harbor.",
+  "image": "poi/statue-of-liberty.jpg",
+  "wiki": "Statue of Liberty"
+ },
+ {
+  "name": "Empire State Building",
+  "city": "New York City",
+  "country": "United States",
+  "type": "Modern",
+  "famous": true,
+  "blurb": "The Empire State Building is a 102-story, supertall skyscraper in the Midtown South neighborhood of Manhattan, New York City, United States.",
+  "image": "poi/empire-state-building.jpg",
+  "wiki": "Empire State Building"
+ },
+ {
+  "name": "Times Square",
+  "city": "New York City",
+  "country": "United States",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "Times Square is one of the world's busiest pedestrian intersections, tourist destinations, and entertainment hubs.",
+  "image": "poi/times-square.jpg",
+  "wiki": "Times Square"
+ },
+ {
+  "name": "Central Park",
+  "city": "New York City",
+  "country": "United States",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Central Park is an urban park between the Upper West Side and Upper East Side neighborhoods of Manhattan in New York City, and the first landscaped park in the United States.",
+  "image": "poi/central-park.jpg",
+  "wiki": "Central Park"
+ },
+ {
+  "name": "Brooklyn Bridge",
+  "city": "New York City",
+  "country": "United States",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "The Brooklyn Bridge is a cable-stayed suspension bridge in New York City, spanning the East River between the boroughs of Manhattan and Brooklyn.",
+  "image": "poi/brooklyn-bridge.jpg",
+  "wiki": "Brooklyn Bridge"
+ },
+ {
+  "name": "Grand Canyon",
+  "city": "Arizona",
+  "country": "United States",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "The Grand Canyon is a steep-sided canyon carved by the Colorado River in Arizona, United States.",
+  "image": "poi/grand-canyon.jpg",
+  "wiki": "Grand Canyon"
+ },
+ {
+  "name": "Yellowstone National Park",
+  "city": "Wyoming",
+  "country": "United States",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Yellowstone National Park is a national park of the United States located mainly in the northwest corner of the state of Wyoming, with small portions extending into Montana and Idaho.",
+  "image": "poi/yellowstone-national-park.jpg",
+  "wiki": "Yellowstone National Park"
+ },
+ {
+  "name": "Yosemite National Park",
+  "city": "California",
+  "country": "United States",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Yosemite National Park is a national park of the United States in California. It is bordered on the southeast by the Sierra National Forest and on the northwest by Stanislaus National Forest.",
+  "image": "poi/yosemite-national-park.jpg",
+  "wiki": "Yosemite National Park"
+ },
+ {
+  "name": "Mount Rushmore",
+  "city": "South Dakota",
+  "country": "United States",
+  "type": "Monument",
+  "famous": true,
+  "blurb": "The Mount Rushmore National Memorial is a national memorial featuring a colossal sculpture carved into the granite face of Mount Rushmore in the Black Hills, about 2 mi southwest of Keystone,...",
+  "image": "poi/mount-rushmore.jpg",
+  "wiki": "Mount Rushmore"
+ },
+ {
+  "name": "Golden Gate Bridge",
+  "city": "San Francisco",
+  "country": "United States",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "The San Francisco Golden Gate Bridge is a suspension bridge spanning the Golden Gate, the one-mile-wide strait connecting San Francisco Bay and the Pacific Ocean in California, United States.",
+  "image": "poi/golden-gate-bridge.jpg",
+  "wiki": "Golden Gate Bridge"
+ },
+ {
+  "name": "Alcatraz Island",
+  "city": "San Francisco",
+  "country": "United States",
+  "type": "Museum",
+  "famous": true,
+  "blurb": "Alcatraz Island is a small island about 1.25 miles offshore from San Francisco in San Francisco Bay, California, near the Golden Gate strait.",
+  "image": "poi/alcatraz-island.jpg",
+  "wiki": "Alcatraz Island"
+ },
+ {
+  "name": "Hollywood Sign",
+  "city": "Los Angeles",
+  "country": "United States",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "The Hollywood Sign is an American landmark and cultural icon overlooking Hollywood, Los Angeles.",
+  "image": "poi/hollywood-sign.jpg",
+  "wiki": "Hollywood Sign"
+ },
+ {
+  "name": "White House",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "type": "Palace",
+  "famous": true,
+  "blurb": "The White House is the official residence and workplace of the president of the United States. Located at 1600 Pennsylvania Avenue NW in Washington, D.C., it has served as the residence of every U.S.",
+  "image": "poi/white-house.jpg",
+  "wiki": "White House"
+ },
+ {
+  "name": "Lincoln Memorial",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "type": "Monument",
+  "famous": true,
+  "blurb": "The Lincoln Memorial is a U.S. national memorial honoring Abraham Lincoln, the 16th president of the United States, located on the western end of the National Mall of Washington, D.C.",
+  "image": "poi/lincoln-memorial.jpg",
+  "wiki": "Lincoln Memorial"
+ },
+ {
+  "name": "Washington Monument",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "type": "Monument",
+  "famous": true,
+  "blurb": "The Washington Monument is a 555-foot tall obelisk on the National Mall in Washington, D.C., built to commemorate George Washington, a Founding Father of the United States and the nation's first...",
+  "image": "poi/washington-monument.jpg",
+  "wiki": "Washington Monument"
+ },
+ {
+  "name": "National Air and Space Museum",
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "type": "Museum",
+  "famous": true,
+  "blurb": "The National Air and Space Museum of the Smithsonian Institution is a museum in Washington, D.C., United States, dedicated to human flight and space exploration.",
+  "image": "poi/national-air-and-space-museum.jpg",
+  "wiki": "National Air and Space Museum"
+ },
+ {
+  "name": "Niagara Falls",
+  "city": "Ontario",
+  "country": "Canada",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Niagara Falls is a group of three waterfalls at the southern end of Niagara Gorge, spanning the border between the Canadian province of Ontario and the U.S.",
+  "image": "poi/niagara-falls.jpg",
+  "wiki": "Niagara Falls"
+ },
+ {
+  "name": "CN Tower",
+  "city": "Toronto",
+  "country": "Canada",
+  "type": "Modern",
+  "famous": true,
+  "blurb": "The CN Tower is a 553.3-metre-high communications and observation tower in Toronto, Ontario, Canada.",
+  "image": "poi/cn-tower.jpg",
+  "wiki": "CN Tower"
+ },
+ {
+  "name": "Banff National Park",
+  "city": "Alberta",
+  "country": "Canada",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Banff National Park is Canada's first national park, established in 1885 as Rocky Mountains Park.",
+  "image": "poi/banff-national-park.jpg",
+  "wiki": "Banff National Park"
+ },
+ {
+  "name": "Old Quebec",
+  "city": "Quebec City",
+  "country": "Canada",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "Old Quebec is a historic neighbourhood of Quebec City, Quebec, Canada. Comprising the Upper Town and Lower Town, the area is a UNESCO World Heritage Site.",
+  "image": "poi/old-quebec.jpg",
+  "wiki": "Old Quebec"
+ },
+ {
+  "name": "Chichen Itza",
+  "city": "Yucatan",
+  "country": "Mexico",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "Chichen Itza was a large pre-Columbian city built by the Maya people of the Terminal Classic period.",
+  "image": "poi/chichen-itza.jpg",
+  "wiki": "Chichen Itza"
+ },
+ {
+  "name": "Teotihuacan",
+  "city": "Mexico City",
+  "country": "Mexico",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "Teotihuacan is an ancient Mesoamerican city located in a sub-valley of the Valley of Mexico, which is located in the State of Mexico, 40 kilometers northeast of modern-day Mexico City.",
+  "image": "poi/teotihuacan.jpg",
+  "wiki": "Teotihuacan"
+ },
+ {
+  "name": "Tulum",
+  "city": "Quintana Roo",
+  "country": "Mexico",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "Tulum is the site of a pre-Columbian Mayan walled city which served as a major port for Coba, in the Mexican state of Quintana Roo.",
+  "image": "poi/tulum.jpg",
+  "wiki": "Tulum"
+ },
+ {
+  "name": "Frida Kahlo Museum",
+  "city": "Mexico City",
+  "country": "Mexico",
+  "type": "Museum",
+  "famous": true,
+  "blurb": "The Frida Kahlo Museum, also known as The Blue House for the structure's cobalt-blue walls, is a historic house museum and art museum dedicated to the life and work of Mexican artist Frida Kahlo.",
+  "image": "poi/frida-kahlo-museum.jpg",
+  "wiki": "Frida Kahlo Museum"
+ },
+ {
+  "name": "Machu Picchu",
+  "city": "Cusco",
+  "country": "Peru",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "Machu Picchu is a 15th-century Inca citadel located in the Eastern Cordillera of southern Peru on a mountain ridge at 2,430 meters.",
+  "image": "poi/machu-picchu.jpg",
+  "wiki": "Machu Picchu"
+ },
+ {
+  "name": "Nazca Lines",
+  "city": "Nazca",
+  "country": "Peru",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "The Nazca lines are a group of geoglyphs made in the soil of the Nazca Desert in southern Peru.",
+  "image": "poi/nazca-lines.jpg",
+  "wiki": "Nazca Lines"
+ },
+ {
+  "name": "Sacred Valley",
+  "city": "Cusco",
+  "country": "Peru",
+  "type": "Natural",
+  "famous": false,
+  "blurb": "The Sacred Valley of the Incas, or the Urubamba Valley, is a valley in the Andes of Peru, north of the Inca capital of Cusco.",
+  "image": "poi/sacred-valley.jpg",
+  "wiki": "Sacred Valley"
+ },
+ {
+  "name": "Christ the Redeemer",
+  "city": "Rio de Janeiro",
+  "country": "Brazil",
+  "type": "Monument",
+  "famous": true,
+  "blurb": "Christ the Redeemer is an Art Deco statue of Jesus in Rio de Janeiro, Brazil, created by French-Polish sculptor Paul Landowski and built by Brazilian engineer Heitor da Silva Costa, in...",
+  "image": "poi/christ-the-redeemer.jpg",
+  "wiki": "Christ the Redeemer (statue)"
+ },
+ {
+  "name": "Sugarloaf Mountain",
+  "city": "Rio de Janeiro",
+  "country": "Brazil",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Sugarloaf Mountain aˈsukaʁ]) is a peak situated in Rio de Janeiro, Brazil, on a peninsula at the mouth of Guanabara Bay.",
+  "image": "poi/sugarloaf-mountain.jpg",
+  "wiki": "Sugarloaf Mountain"
+ },
+ {
+  "name": "Iguazu Falls",
+  "city": "Parana",
+  "country": "Brazil",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "The Iguazú Falls or Iguaçu Falls are waterfalls of the Iguazu River on the border of the Argentine province of Misiones and the Brazilian state of Paraná.",
+  "image": "poi/iguazu-falls.jpg",
+  "wiki": "Iguazu Falls"
+ },
+ {
+  "name": "Copacabana Beach",
+  "city": "Rio de Janeiro",
+  "country": "Brazil",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Copacabana is a Brazilian bairro located in the South Zone of the city of Rio de Janeiro, Brazil.",
+  "image": "poi/copacabana-beach.jpg",
+  "wiki": "Copacabana, Rio de Janeiro"
+ },
+ {
+  "name": "Amazon Rainforest",
+  "city": "Amazon Basin",
+  "country": "Brazil",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "The Amazon rainforest, also called the Amazon jungle, Amazonia, or simply the Amazon, is a moist broadleaf tropical rainforest in the Amazon biome that covers most of the Amazon basin of South...",
+  "image": "poi/amazon-rainforest.jpg",
+  "wiki": "Amazon rainforest"
+ },
+ {
+  "name": "Salar de Uyuni",
+  "city": "Potosi",
+  "country": "Bolivia",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Salar de Uyuni is the largest salt flat in the world, with an area of approximately 10,582 square kilometres.",
+  "image": "poi/salar-de-uyuni.jpg",
+  "wiki": "Salar de Uyuni"
+ },
+ {
+  "name": "Easter Island",
+  "city": "Easter Island",
+  "country": "Chile",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "Easter Island is an island and special territory of Chile in the southeastern Pacific Ocean, at the southeasternmost point of the Polynesian Triangle in Oceania.",
+  "image": "poi/easter-island.jpg",
+  "wiki": "Easter Island"
+ },
+ {
+  "name": "Torres del Paine",
+  "city": "Patagonia",
+  "country": "Chile",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Torres del Paine National Park is a national park encompassing mountains, glaciers, lakes, and rivers in southern Chilean Patagonia.",
+  "image": "poi/torres-del-paine.jpg",
+  "wiki": "Torres del Paine National Park"
+ },
+ {
+  "name": "Perito Moreno Glacier",
+  "city": "Patagonia",
+  "country": "Argentina",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "The Perito Moreno, Francisco Gormaz or Bismarck Glacier is a glacier located in Los Glaciares National Park in southwest Santa Cruz Province, Argentina, and originated in the Magallanes Region in...",
+  "image": "poi/perito-moreno-glacier.jpg",
+  "wiki": "Perito Moreno Glacier"
+ },
+ {
+  "name": "Galapagos Islands",
+  "city": "Pacific Ocean",
+  "country": "Ecuador",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "The Galápagos Islands are an archipelago of volcanic islands in the Eastern Pacific, located around the equator, 485 nautical miles west of the mainland of South America.",
+  "image": "poi/galapagos-islands.jpg",
+  "wiki": "Galápagos Islands"
+ },
+ {
+  "name": "Panama Canal",
+  "city": "Panama City",
+  "country": "Panama",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "The Panama Canal is an artificial 82-kilometer waterway in Panama that connects the Caribbean Sea in the Atlantic Ocean with the Pacific Ocean.",
+  "image": "poi/panama-canal.jpg",
+  "wiki": "Panama Canal"
+ },
+ {
+  "name": "Old Havana",
+  "city": "Havana",
+  "country": "Cuba",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "Old Havana is the city-center and one of the 15 municipalities forming Havana, Cuba. It has the second highest population density in the city and contains the core of the original city of Havana.",
+  "image": "poi/old-havana.jpg",
+  "wiki": "Old Havana"
+ },
+ {
+  "name": "Mesa Verde",
+  "city": "Colorado",
+  "country": "United States",
+  "type": "Ancient",
+  "famous": true,
+  "blurb": "Mesa Verde National Park is a national park of the United States and UNESCO World Heritage Site located in Montezuma County, Colorado, and the only World Heritage Site in Colorado.",
+  "image": "poi/mesa-verde.jpg",
+  "wiki": "Mesa Verde National Park"
+ },
+ {
+  "name": "Antelope Canyon",
+  "city": "Arizona",
+  "country": "United States",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Navajo Upper Antelope Canyon is a slot canyon in the American Southwest, on Navajo land east of Lechee, Arizona.",
+  "image": "poi/antelope-canyon.jpg",
+  "wiki": "Antelope Canyon"
+ },
+ {
+  "name": "Las Vegas Strip",
+  "city": "Las Vegas",
+  "country": "United States",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "The Las Vegas Strip is a stretch of Las Vegas Boulevard in Clark County, Nevada, that is known for its concentration of resort hotels and casinos.",
+  "image": "poi/las-vegas-strip.jpg",
+  "wiki": "Las Vegas Strip"
+ },
+ {
+  "name": "Disneyland",
+  "city": "Anaheim",
+  "country": "United States",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "Disneyland is a theme park at the Disneyland Resort in Anaheim, California, United States. It was the first theme park opened by the Walt Disney Company and the only one designed and constructed...",
+  "image": "poi/disneyland.jpg",
+  "wiki": "Disneyland"
+ },
+ {
+  "name": "Walt Disney World",
+  "city": "Orlando",
+  "country": "United States",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "Walt Disney World Resort is an entertainment and vacation resort complex located about 20 miles southwest of Orlando, Florida, United States.",
+  "image": "poi/walt-disney-world.jpg",
+  "wiki": "Walt Disney World"
+ },
+ {
+  "name": "Kennedy Space Center",
+  "city": "Florida",
+  "country": "United States",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "The John F. Kennedy Space Center, located on Merritt Island, Florida, is one of the ten field centers of NASA.",
+  "image": "poi/kennedy-space-center.jpg",
+  "wiki": "Kennedy Space Center"
+ },
+ {
+  "name": "One World Trade Center",
+  "city": "New York City",
+  "country": "United States",
+  "type": "Modern",
+  "famous": true,
+  "blurb": "One World Trade Center, also known as One WTC and the Freedom Tower, is the main building of the rebuilt World Trade Center complex in Lower Manhattan, New York City.",
+  "image": "poi/one-world-trade-center.jpg",
+  "wiki": "One World Trade Center"
+ },
+ {
+  "name": "Hoover Dam",
+  "city": "Nevada",
+  "country": "United States",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "The Hoover Dam is a concrete arch–gravity dam in the Black Canyon of the Colorado River, on the boundary between the U.S.",
+  "image": "poi/hoover-dam.jpg",
+  "wiki": "Hoover Dam"
+ },
+ {
+  "name": "Santorini",
+  "city": "Cyclades",
+  "country": "Greece",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Santorini, officially Thira or Thera, is a Greek island in the southern Aegean Sea, about 200 km southeast from the mainland.",
+  "image": "poi/santorini.jpg",
+  "wiki": "Santorini"
+ },
+ {
+  "name": "Plitvice Lakes",
+  "city": "Lika",
+  "country": "Croatia",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Plitvice Lakes National Park is one of the oldest and largest national parks in Croatia. In 1979, Plitvice Lakes National Park was inscribed on the UNESCO World Heritage list, for its outstanding...",
+  "image": "poi/plitvice-lakes.jpg",
+  "wiki": "Plitvice Lakes National Park"
+ },
+ {
+  "name": "Dubrovnik Old Town",
+  "city": "Dubrovnik",
+  "country": "Croatia",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "Dubrovnik, historically also known as Ragusa, is a city in southern Dalmatia, Croatia, by the Adriatic Sea.",
+  "image": "poi/dubrovnik-old-town.jpg",
+  "wiki": "Dubrovnik"
+ },
+ {
+  "name": "Blue Lagoon",
+  "city": "Grindavik",
+  "country": "Iceland",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "The Blue Lagoon is a geothermal spa in southwestern Iceland. The spa is located in a lava field 5 km from Grindavík and in front of Mount Þorbjörn on the Reykjanes Peninsula, in a location...",
+  "image": "poi/blue-lagoon.jpg",
+  "wiki": "Blue Lagoon (geothermal spa)"
+ },
+ {
+  "name": "Aurora Borealis",
+  "city": "Reykjavik",
+  "country": "Iceland",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "An aurora is a natural light in Earth's upper atmosphere caused by charged particles from the Sun colliding with atoms and molecules in the atmosphere.",
+  "image": "poi/aurora-borealis.jpg",
+  "wiki": "Aurora"
+ },
+ {
+  "name": "Geirangerfjord",
+  "city": "Geiranger",
+  "country": "Norway",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Geirangerfjorden or Geiranger Fjord is a fjord in the Sunnmøre region of Møre og Romsdal county, Norway.",
+  "image": "poi/geirangerfjord.jpg",
+  "wiki": "Geirangerfjord"
+ },
+ {
+  "name": "Nyhavn",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "Nyhavn is a 17th-century waterfront, canal and entertainment district in Copenhagen, Denmark. Stretching from Kongens Nytorv to the Inner Harbour just south of the Royal Playhouse, it is lined by...",
+  "image": "poi/nyhavn.jpg",
+  "wiki": "Nyhavn"
+ },
+ {
+  "name": "Stockholm Palace",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "type": "Palace",
+  "famous": false,
+  "blurb": "Stockholm Palace, or the Royal Palace, is the official residence and major royal palace of the Swedish monarch.",
+  "image": "poi/stockholm-palace.jpg",
+  "wiki": "Stockholm Palace"
+ },
+ {
+  "name": "Helsinki Cathedral",
+  "city": "Helsinki",
+  "country": "Finland",
+  "type": "Religious",
+  "famous": false,
+  "blurb": "Helsinki Cathedral is the Finnish Evangelical Lutheran cathedral of the Diocese of Helsinki, located in the neighborhood of Kruununhaka in the centre of Helsinki, Finland, at the Senate Square.",
+  "image": "poi/helsinki-cathedral.jpg",
+  "wiki": "Helsinki Cathedral"
+ },
+ {
+  "name": "Bran Castle",
+  "city": "Brasov",
+  "country": "Romania",
+  "type": "Castle",
+  "famous": true,
+  "blurb": "Bran Castle is a castle in Bran, 25 kilometres southwest of Brașov. The castle was built by Saxons in 1377 who were given the privilege by Louis I of Hungary.",
+  "image": "poi/bran-castle.jpg",
+  "wiki": "Bran Castle"
+ },
+ {
+  "name": "Rila Monastery",
+  "city": "Rila",
+  "country": "Bulgaria",
+  "type": "Religious",
+  "famous": false,
+  "blurb": "The Monastery of Saint John of Rila, also known as Rila Monastery, is the largest and most famous Eastern Orthodox monastery in Bulgaria.",
+  "image": "poi/rila-monastery.jpg",
+  "wiki": "Rila Monastery"
+ },
+ {
+  "name": "Lake Bled",
+  "city": "Bled",
+  "country": "Slovenia",
+  "type": "Natural",
+  "famous": true,
+  "blurb": "Lake Bled is a lake in the Julian Alps of the Upper Carniolan region of northwestern Slovenia, where it adjoins the town of Bled.",
+  "image": "poi/lake-bled.jpg",
+  "wiki": "Lake Bled"
+ },
+ {
+  "name": "Hungarian Parliament Building",
+  "city": "Budapest",
+  "country": "Hungary",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "The Hungarian Parliament Building, also known as the Parliament of Budapest after its location, is the seat of the National Assembly of Hungary, a notable landmark of Hungary, and a popular...",
+  "image": "poi/hungarian-parliament-building.jpg",
+  "wiki": "Budapest Parliament Building"
+ },
+ {
+  "name": "Fisherman's Bastion",
+  "city": "Budapest",
+  "country": "Hungary",
+  "type": "Landmark",
+  "famous": true,
+  "blurb": "The Fisherman's Bastion, or Halászbástya, is one of the best known historical monuments in Budapest, located near the Buda Castle, in the Várkerület.",
+  "image": "poi/fisherman-s-bastion.jpg",
+  "wiki": "Fisherman's Bastion"
+ }
+]

@@ -1,0 +1,9 @@
+{
+  "appId": "com.quizatlas.app",
+  "appName": "QuizAtlas",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#05070f"
+  }
+}

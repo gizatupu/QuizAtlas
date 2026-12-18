@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">QuizAtlas</string>
+    <string name="title_activity_main">QuizAtlas</string>
+    <string name="package_name">com.quizatlas.app</string>
+    <string name="custom_url_scheme">com.quizatlas.app</string>
+</resources>

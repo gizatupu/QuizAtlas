@@ -1,0 +1,17 @@
+node_modules/
+dist/
+release/*.apk
+*.tsbuildinfo
+
+# Android build output and local signing material
+android/.gradle/
+android/build/
+android/app/build/
+android/capacitor-cordova-android-plugins/build/
+android/local.properties
+android/.idea/
+*.keystore
+*.jks
+
+.DS_Store
+*.log
