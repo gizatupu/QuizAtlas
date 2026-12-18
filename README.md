@@ -5,7 +5,9 @@ A gamified general-knowledge trivia game: 8,648 questions across science, film, 
 ## Play
 
 - Web: https://work-1-ankihwhegwxeanry.prod-runtime.all-hands.dev/
-- Android APK: https://work-2-ankihwhegwxeanry.prod-runtime.all-hands.dev/ (`QuizAtlas-1.0.apk`, 13 MB, Android 5.1+)
+- Download page: https://work-2-ankihwhegwxeanry.prod-runtime.all-hands.dev/
+- Android APK (GitHub release): https://github.com/gizatupu/QuizAtlas/releases/download/v1.0/QuizAtlas-1.0.apk (13 MB, Android 5.1+)
+- Source: https://github.com/gizatupu/QuizAtlas
 
 ## Content
 
